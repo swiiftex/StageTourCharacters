@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+.vs/
+
+# Character models are never part of this repository: most are somebody else's work.
+*.yargchar
+*.vrm
+*.blend
+*.blend1
+*.fbx
+*.glb

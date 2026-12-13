@@ -1,0 +1,7 @@
+Put your .yargchar character files in this folder, next to this text file. Subfolders are not read.
+
+They are sorted by file name. The first one replaces the first character in Stage Tour's character list,
+the second one replaces the second, and so on.
+
+Restart Stage Tour after adding or removing files. The mod then writes assignments.txt here, which lists
+the character each file replaces.
